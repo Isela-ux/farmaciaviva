@@ -19,26 +19,23 @@ export function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-50 border-b-2 border-sun-gold/25 bg-botanical/95 backdrop-blur-sm shadow-sm">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
+    <header className="sticky top-0 z-50 border-b-4 border-sun-gold bg-forest text-cream shadow-md">
+      <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-3 sm:flex-row sm:items-center sm:justify-between sm:px-6">
         <Link
           href="/"
-          className="group flex items-center gap-2 rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-sun-gold/60 focus-visible:ring-offset-2"
+          className="flex items-center gap-3 outline-none focus-visible:ring-2 focus-visible:ring-sun-gold"
         >
-          <span
-            className="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-forest to-leaf-bright text-lg text-white shadow-md ring-2 ring-sun-gold/30"
-            aria-hidden
-          >
-            🌿
+          <span className="h-8 w-1.5 bg-sun-gold" aria-hidden />
+          <span>
+            <span className="block text-[10px] font-semibold uppercase tracking-[0.22em] text-sun-gold">
+              Copia de revisión
+            </span>
+            <span className="block text-base font-semibold leading-tight text-cream">
+              Farmacia Viva
+            </span>
           </span>
-          <div>
-            <p className="text-sm font-semibold leading-tight text-forest">Farmacia Viva</p>
-            <p className="text-[11px] font-medium uppercase tracking-wide text-sun-amber">
-              Plantas medicinales
-            </p>
-          </div>
         </Link>
-        <nav className="flex items-center gap-1 sm:gap-2" aria-label="Principal">
+        <nav className="flex flex-wrap items-center gap-x-4 gap-y-1" aria-label="Principal">
           {links.map((link) => {
             const activa = rutaActiva(pathname, link.href);
             return (
@@ -46,10 +43,10 @@ export function Header() {
                 key={link.href}
                 href={link.href}
                 aria-current={activa ? "page" : undefined}
-                className={`rounded-lg px-3 py-1.5 text-sm font-medium outline-none transition focus-visible:ring-2 focus-visible:ring-sun-gold/60 focus-visible:ring-offset-2 ${
+                className={`border-b-2 pb-0.5 text-sm outline-none focus-visible:ring-2 focus-visible:ring-sun-gold ${
                   activa
-                    ? "bg-cream text-leaf-bright"
-                    : "text-forest hover:bg-cream hover:text-leaf-bright"
+                    ? "border-sun-gold font-semibold text-sun-gold"
+                    : "border-transparent text-mint hover:border-mint hover:text-cream"
                 }`}
               >
                 {link.label}

@@ -36,8 +36,11 @@ export default function RootLayout({
         <main id="contenido-principal" className="flex min-h-0 flex-1 flex-col">
           {children}
         </main>
-        <footer className="border-t border-forest/10 bg-botanical py-6 text-center text-xs text-earth">
-          Farmacia Viva · VIC 2026 · Recurso educativo sobre plantas medicinales
+        <footer className="border-t-4 border-sun-gold bg-forest py-5 text-mint">
+          <div className="mx-auto flex max-w-6xl flex-col gap-1 px-4 text-xs sm:flex-row sm:items-center sm:justify-between sm:px-6">
+            <p className="font-semibold text-cream">Farmacia Viva · copia de revisión</p>
+            <p>Recurso educativo sobre plantas medicinales · VIC 2026</p>
+          </div>
         </footer>
       </body>
     </html>

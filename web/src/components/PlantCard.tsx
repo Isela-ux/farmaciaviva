@@ -13,9 +13,9 @@ export function PlantCard({ planta }: { planta: PlantaCatalogo }) {
   return (
     <Link
       href={`/planta/${nombreComun.id_especie}?nombre=${encodeURIComponent(nombreComun.nombre_comun)}`}
-      className="group flex flex-col overflow-hidden rounded-xl border-2 border-sun-gold/20 bg-card-white shadow-sm ring-1 ring-forest/5 outline-none transition hover:-translate-y-0.5 hover:border-sun-gold/40 hover:shadow-md focus-visible:ring-2 focus-visible:ring-sun-gold/50 focus-visible:ring-offset-2"
+      className="group flex flex-row overflow-hidden border border-forest/10 border-l-4 border-l-sun-gold bg-card-white outline-none transition hover:border-forest/30 focus-visible:ring-2 focus-visible:ring-sun-gold/50"
     >
-      <div className="relative aspect-[4/3] bg-gradient-to-b from-mint-light/50 to-white">
+      <div className="relative h-28 w-28 shrink-0 bg-mint-light sm:h-32 sm:w-32">
         {mostrarFoto ? (
           <Image
             src={imagenUrl!}

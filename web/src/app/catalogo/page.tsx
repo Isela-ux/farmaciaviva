@@ -26,7 +26,9 @@ export default async function CatalogoPage() {
   return (
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
       <div className="mb-8">
-        <h1 className="text-3xl font-bold text-forest">Catálogo de plantas</h1>
+        <h1 className="border-l-4 border-sun-gold pl-3 text-3xl font-bold text-forest">
+          Catálogo de plantas
+        </h1>
         <p className="mt-1 text-earth-soft">
           {totalEspecies > 0
             ? `${totalEspecies} especies medicinales con búsqueda, filtros por familia y región.`
