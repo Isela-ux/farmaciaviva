@@ -7,6 +7,7 @@ const links = [
   { href: "/", label: "Inicio" },
   { href: "/catalogo", label: "Catálogo" },
   { href: "/asistente", label: "Médico Virtual" },
+  { href: "/como-funciona", label: "Cómo funciona" },
 ];
 
 function rutaActiva(pathname: string, href: string): boolean {
