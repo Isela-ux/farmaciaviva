@@ -24,7 +24,7 @@ export default async function HomePage() {
         <div className="mx-auto grid max-w-6xl gap-8 lg:grid-cols-[1.4fr_0.8fr] lg:items-stretch">
           <div className="border-l-4 border-forest pl-5">
             <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-sun-amber">
-              Farmacia Viva · copia de revisión
+              Farmacia Viva · VIC 2026
             </p>
             <h1 className="mt-2 max-w-xl text-4xl font-bold leading-tight text-forest sm:text-5xl">
               Plantas medicinales de México

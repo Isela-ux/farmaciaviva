@@ -26,13 +26,8 @@ export function Header() {
           className="flex items-center gap-3 outline-none focus-visible:ring-2 focus-visible:ring-sun-gold"
         >
           <span className="h-8 w-1.5 bg-sun-gold" aria-hidden />
-          <span>
-            <span className="block text-[10px] font-semibold uppercase tracking-[0.22em] text-sun-gold">
-              Copia de revisión
-            </span>
-            <span className="block text-base font-semibold leading-tight text-cream">
-              Farmacia Viva
-            </span>
+          <span className="block text-base font-semibold leading-tight text-cream">
+            Farmacia Viva
           </span>
         </Link>
         <nav className="flex flex-wrap items-center gap-x-4 gap-y-1" aria-label="Principal">
